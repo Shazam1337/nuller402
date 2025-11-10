@@ -1,0 +1,30 @@
+.manifesto {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000000;
+  padding: 6rem 2rem;
+}
+
+.manifesto-content {
+  max-width: 1000px;
+  text-align: center;
+}
+
+.manifesto-text {
+  font-family: 'Space Grotesk', monospace;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 400;
+  line-height: 1.6;
+  color: #FFFFFF;
+  letter-spacing: 0.05em;
+  margin-bottom: 3rem;
+}
+
+@media (max-width: 768px) {
+  .manifesto-text {
+    line-height: 1.8;
+  }
+}
+

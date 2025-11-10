@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --black: #000000;
+  --white: #FFFFFF;
+  --graphite: #5A5A5A;
+  --silver: #C0C0C0;
+  --neon-cold: #8F8FFF;
+  --transition-delay: 150ms;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Space Grotesk', 'IBM Plex Mono', monospace;
+  background-color: var(--black);
+  color: var(--white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 2px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--graphite);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--silver);
+}
+
+/* Override wallet adapter styles to match Form402 aesthetic */
+.wallet-adapter-button {
+  font-family: 'IBM Plex Mono', monospace !important;
+  background: transparent !important;
+  border: 1px solid #8F8FFF !important;
+  color: #8F8FFF !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  transition: all 0.3s ease !important;
+}
+
+.wallet-adapter-button:hover {
+  background: rgba(143, 143, 255, 0.1) !important;
+  box-shadow: 0 0 15px rgba(143, 143, 255, 0.3) !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  background: rgba(0, 0, 0, 0.95) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.wallet-adapter-modal {
+  background: #000000 !important;
+  border: 1px solid #5A5A5A !important;
+}
+
+.wallet-adapter-modal-title {
+  font-family: 'Space Grotesk', monospace !important;
+  color: #FFFFFF !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.2em !important;
+}
+
+.wallet-adapter-modal-list {
+  border-top: 1px solid #5A5A5A !important;
+}
+
+.wallet-adapter-modal-list-item {
+  border-bottom: 1px solid #5A5A5A !important;
+  transition: all 0.3s ease !important;
+}
+
+.wallet-adapter-modal-list-item:hover {
+  background: rgba(143, 143, 255, 0.1) !important;
+  border-color: #8F8FFF !important;
+}
+
+.wallet-adapter-modal-list-item button {
+  font-family: 'IBM Plex Mono', monospace !important;
+  color: #FFFFFF !important;
+}
+
