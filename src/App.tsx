@@ -8,9 +8,7 @@ import '@solana/wallet-adapter-react-ui/styles.css'
 
 import Navigation from './components/Navigation'
 import Hero from './components/Hero'
-import About from './components/About'
-import Principles from './components/Principles'
-import Structure from './components/Structure'
+import VoidField from './components/VoidField'
 import Manifesto from './components/Manifesto'
 import Contact from './components/Contact'
 
@@ -33,9 +31,7 @@ function App() {
           <div className="app">
             <Navigation />
             <Hero />
-            <About />
-            <Principles />
-            <Structure />
+            <VoidField />
             <Manifesto />
             <Contact />
           </div>

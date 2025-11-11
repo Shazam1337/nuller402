@@ -4,9 +4,9 @@
   left: 0;
   right: 0;
   z-index: 1000;
-  background: rgba(0, 0, 0, 0.8);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid #5A5A5A;
+  background: transparent;
+  backdrop-filter: none;
+  border: none;
 }
 
 .nav-container {
@@ -23,60 +23,43 @@
   cursor: pointer;
   display: flex;
   align-items: center;
-  transition: opacity 0.3s ease;
-}
-
-.logo:hover {
-  opacity: 0.8;
+  transition: opacity 0.4s ease;
 }
 
 .logo-image {
-  height: 3.4rem;
+  height: 64px;
   width: auto;
   display: block;
 }
 
 .nav-links {
   display: flex;
-  gap: 2rem;
+  gap: 2.5rem;
   align-items: center;
   flex-wrap: wrap;
 }
 
 .nav-links button {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
   font-size: 0.875rem;
   font-weight: 400;
-  letter-spacing: 0.1em;
-  color: #C0C0C0;
+  letter-spacing: 0.15em;
+  color: #FFFFFF;
   background: transparent;
   border: none;
   cursor: pointer;
   text-transform: uppercase;
   padding: 0.5rem 0;
   position: relative;
-  transition: color 0.3s ease;
+  transition: opacity 0.4s ease;
 }
 
-.nav-links button::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 0;
-  height: 1px;
-  background: #8F8FFF;
-  transition: width 0.3s ease;
-}
-
-.nav-links button:hover,
 .nav-links button.active {
-  color: #FFFFFF;
+  opacity: 1;
 }
 
-.nav-links button:hover::after,
-.nav-links button.active::after {
-  width: 100%;
+.nav-links button:not(.active) {
+  opacity: 0.7;
 }
 
 .nav-actions {
@@ -86,34 +69,27 @@
 }
 
 .social-link {
-  color: #C0C0C0;
-  transition: color 0.3s ease;
+  color: #FFFFFF;
+  transition: opacity 0.4s ease;
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-.social-link:hover {
-  color: #8F8FFF;
+  opacity: 0.8;
 }
 
 .connect-wallet {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 400;
   letter-spacing: 0.1em;
   padding: 0.75rem 1.5rem;
   background: transparent;
-  border: 1px solid #8F8FFF;
-  color: #8F8FFF;
+  border: 1px solid #FFFFFF;
+  color: #FFFFFF;
   cursor: pointer;
   text-transform: uppercase;
-  transition: all 0.3s ease;
-}
-
-.connect-wallet:hover {
-  background: rgba(143, 143, 255, 0.1);
-  box-shadow: 0 0 15px rgba(143, 143, 255, 0.3);
+  transition: opacity 0.4s ease;
+  opacity: 0.9;
 }
 
 @media (max-width: 968px) {
@@ -126,7 +102,7 @@
     order: 3;
     width: 100%;
     justify-content: center;
-    gap: 1rem;
+    gap: 1.5rem;
   }
 
   .nav-links button {
@@ -136,7 +112,7 @@
 
 @media (max-width: 640px) {
   .nav-links {
-    gap: 0.5rem;
+    gap: 1rem;
   }
 
   .nav-links button {

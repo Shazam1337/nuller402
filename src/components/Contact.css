@@ -59,9 +59,9 @@
 }
 
 .form-submit:hover {
-  border-color: #8F8FFF;
-  color: #8F8FFF;
-  box-shadow: 0 0 20px rgba(143, 143, 255, 0.2);
+  border-color: #FFFFFF;
+  color: #FFFFFF;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
 }
 
 .contact-footer {
@@ -71,17 +71,19 @@
 }
 
 .coordinate {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
   font-size: 0.875rem;
-  color: #8F8FFF;
+  color: #C0C0C0;
   margin-bottom: 1rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
 }
 
 .copyright {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
   font-size: 0.75rem;
   color: #5A5A5A;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 

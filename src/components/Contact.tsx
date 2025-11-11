@@ -78,7 +78,7 @@ const Contact = () => {
           transition={{ duration: 1, delay: 0.5 }}
         >
           <p className="coordinate">Coordinate: (4, 0, 2)</p>
-          <p className="copyright">© Form402 | Constructed in Solana Space</p>
+          <p className="copyright">© Nuller402 | Constructed in Solana space</p>
         </motion.div>
       </motion.div>
     </section>

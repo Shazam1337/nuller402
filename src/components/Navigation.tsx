@@ -11,7 +11,7 @@ const Navigation = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['hero', 'about', 'principles', 'structure', 'manifesto', 'contact']
+      const sections = ['hero', 'void-field', 'manifest', 'contact']
       const scrollPosition = window.scrollY + 100
 
       for (const section of sections) {
@@ -42,56 +42,48 @@ const Navigation = () => {
       className="navigation"
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.8, delay: 0.2 }}
+      transition={{ duration: 1.2, delay: 0.3, ease: [0.25, 0.1, 0.25, 1] }}
     >
       <div className="nav-container">
         <motion.div
           className="logo"
           onClick={() => scrollToSection('hero')}
-          whileHover={{ scale: 1.05 }}
-          transition={{ delay: 0.15 }}
+          whileHover={{ opacity: 0.7 }}
+          transition={{ duration: 0.4 }}
         >
-          <img src="/logo.png" alt="Form402" className="logo-image" />
+          <img src="/logo.png" alt="Nuller402" className="logo-image" />
         </motion.div>
 
         <div className="nav-links">
           <motion.button
-            className={activeSection === 'about' ? 'active' : ''}
-            onClick={() => scrollToSection('about')}
-            whileHover={{ scale: 1.05 }}
-            transition={{ delay: 0.15 }}
+            className={activeSection === 'hero' ? 'active' : ''}
+            onClick={() => scrollToSection('hero')}
+            whileHover={{ opacity: 0.8 }}
+            transition={{ duration: 0.3 }}
           >
-            About
+            Null
           </motion.button>
           <motion.button
-            className={activeSection === 'principles' ? 'active' : ''}
-            onClick={() => scrollToSection('principles')}
-            whileHover={{ scale: 1.05 }}
-            transition={{ delay: 0.15 }}
+            className={activeSection === 'void-field' ? 'active' : ''}
+            onClick={() => scrollToSection('void-field')}
+            whileHover={{ opacity: 0.8 }}
+            transition={{ duration: 0.3 }}
           >
-            Principles
+            Void
           </motion.button>
           <motion.button
-            className={activeSection === 'structure' ? 'active' : ''}
-            onClick={() => scrollToSection('structure')}
-            whileHover={{ scale: 1.05 }}
-            transition={{ delay: 0.15 }}
+            className={activeSection === 'manifest' ? 'active' : ''}
+            onClick={() => scrollToSection('manifest')}
+            whileHover={{ opacity: 0.8 }}
+            transition={{ duration: 0.3 }}
           >
-            Structure
-          </motion.button>
-          <motion.button
-            className={activeSection === 'manifesto' ? 'active' : ''}
-            onClick={() => scrollToSection('manifesto')}
-            whileHover={{ scale: 1.05 }}
-            transition={{ delay: 0.15 }}
-          >
-            Manifesto
+            Manifest
           </motion.button>
           <motion.button
             className={activeSection === 'contact' ? 'active' : ''}
             onClick={() => scrollToSection('contact')}
-            whileHover={{ scale: 1.05 }}
-            transition={{ delay: 0.15 }}
+            whileHover={{ opacity: 0.8 }}
+            transition={{ duration: 0.3 }}
           >
             Contact
           </motion.button>
@@ -99,14 +91,14 @@ const Navigation = () => {
 
         <div className="nav-actions">
           <motion.a
-            href="https://x.com/Form402"
+            href="https://x.com/Nuller402"
             target="_blank"
             rel="noopener noreferrer"
             className="social-link"
-            whileHover={{ scale: 1.1, opacity: 0.8 }}
-            transition={{ delay: 0.15 }}
+            whileHover={{ opacity: 0.7 }}
+            transition={{ duration: 0.3 }}
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
             </svg>
           </motion.a>
@@ -114,13 +106,12 @@ const Navigation = () => {
           <motion.button
             className="connect-wallet"
             onClick={() => setVisible(true)}
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            transition={{ delay: 0.15 }}
+            whileHover={{ opacity: 0.8 }}
+            transition={{ duration: 0.3 }}
           >
             {connected
               ? `${publicKey?.toString().slice(0, 4)}...${publicKey?.toString().slice(-4)}`
-              : 'Enter Node'}
+              : 'Access Null'}
           </motion.button>
         </div>
       </div>

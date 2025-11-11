@@ -1,35 +1,43 @@
+import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import './Manifesto.css'
 
 const Manifesto = () => {
+  const [visibleLines, setVisibleLines] = useState(0)
+  const lines = [
+    'Null is the origin.',
+    'Every line begins and ends in nothingness.',
+    '402 is the rebirth coordinate.',
+  ]
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setVisibleLines((prev) => {
+        if (prev < lines.length) {
+          return prev + 1
+        }
+        return prev
+      })
+    }, 1500)
+
+    return () => clearInterval(timer)
+  }, [lines.length])
+
   return (
-    <section id="manifesto" className="manifesto">
-      <motion.div
-        className="manifesto-content"
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        viewport={{ once: true, margin: '-100px' }}
-        transition={{ duration: 1.5 }}
-      >
-        <motion.p
-          className="manifesto-text"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 1, delay: 0.3 }}
-        >
-          402 is the coordinate where form becomes truth.
-        </motion.p>
-        <motion.p
-          className="manifesto-text"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 1, delay: 0.6 }}
-        >
-          Every motion, every proportion, every line — a statement of precision.
-        </motion.p>
-      </motion.div>
+    <section id="manifest" className="manifesto">
+      <div className="manifesto-content">
+        {lines.map((line, index) => (
+          <motion.p
+            key={index}
+            className="manifesto-text"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: visibleLines > index ? 1 : 0 }}
+            transition={{ duration: 1, ease: [0.25, 0.1, 0.25, 1] }}
+          >
+            {line}
+          </motion.p>
+        ))}
+      </div>
     </section>
   )
 }

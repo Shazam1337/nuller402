@@ -9,7 +9,7 @@
   --white: #FFFFFF;
   --graphite: #5A5A5A;
   --silver: #C0C0C0;
-  --neon-cold: #8F8FFF;
+  --neon-cold: #A0A0FF;
   --transition-delay: 150ms;
 }
 
@@ -18,7 +18,7 @@ html {
 }
 
 body {
-  font-family: 'Space Grotesk', 'IBM Plex Mono', monospace;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
   background-color: var(--black);
   color: var(--white);
   overflow-x: hidden;
@@ -48,20 +48,20 @@ body {
   background: var(--silver);
 }
 
-/* Override wallet adapter styles to match Form402 aesthetic */
+/* Override wallet adapter styles to match Nuller402 aesthetic */
 .wallet-adapter-button {
-  font-family: 'IBM Plex Mono', monospace !important;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace !important;
   background: transparent !important;
-  border: 1px solid #8F8FFF !important;
-  color: #8F8FFF !important;
+  border: 1px solid #FFFFFF !important;
+  color: #FFFFFF !important;
   text-transform: uppercase !important;
   letter-spacing: 0.1em !important;
-  transition: all 0.3s ease !important;
+  transition: all 0.4s ease !important;
 }
 
 .wallet-adapter-button:hover {
-  background: rgba(143, 143, 255, 0.1) !important;
-  box-shadow: 0 0 15px rgba(143, 143, 255, 0.3) !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2) !important;
 }
 
 .wallet-adapter-modal-wrapper {
@@ -75,7 +75,7 @@ body {
 }
 
 .wallet-adapter-modal-title {
-  font-family: 'Space Grotesk', monospace !important;
+  font-family: 'IBM Plex Mono', 'Courier New', monospace !important;
   color: #FFFFFF !important;
   text-transform: uppercase !important;
   letter-spacing: 0.2em !important;
@@ -91,8 +91,8 @@ body {
 }
 
 .wallet-adapter-modal-list-item:hover {
-  background: rgba(143, 143, 255, 0.1) !important;
-  border-color: #8F8FFF !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: #FFFFFF !important;
 }
 
 .wallet-adapter-modal-list-item button {
